@@ -1,0 +1,1501 @@
+{
+  "split": "validation",
+  "model": "vinid/plip",
+  "training_gallery": 5907,
+  "evaluation_queries": 831,
+  "k": 10,
+  "repeats": 5,
+  "index_types": [
+    "flat",
+    "hnsw",
+    "ivf_flat",
+    "ivf_pq"
+  ],
+  "representations": [
+    {
+      "representation": "combined_qa",
+      "image_to_text": [
+        {
+          "index": "flat",
+          "target_retrieval": {
+            "recall_at_1": 0.0048134777376654635,
+            "recall_at_5": 0.021660649819494584,
+            "recall_at_10": 0.03489771359807461,
+            "mrr_at_10": 0.01177869463068019,
+            "ndcg_at_10": 0.017163119710058516,
+            "queries": 831
+          },
+          "ann_recall_at_10_vs_flat": 1.0,
+          "mean_query_latency_ms": 0.005976473923803954,
+          "build_seconds": 0.0009172088466584682,
+          "index_size_mb": 13.160199165344238,
+          "exact_flat_target_recall_at_10": 0.03489771359807461,
+          "direction": "image_to_text"
+        },
+        {
+          "index": "hnsw",
+          "target_retrieval": {
+            "recall_at_1": 0.0048134777376654635,
+            "recall_at_5": 0.02045728038507822,
+            "recall_at_10": 0.032490974729241874,
+            "mrr_at_10": 0.010599201573930815,
+            "ndcg_at_10": 0.015634708448026592,
+            "queries": 831
+          },
+          "ann_recall_at_10_vs_flat": 0.7821901323706378,
+          "mean_query_latency_ms": 0.007556307787427547,
+          "build_seconds": 0.09998279088176787,
+          "index_size_mb": 14.906183242797852,
+          "exact_flat_target_recall_at_10": 0.03489771359807461,
+          "direction": "image_to_text"
+        },
+        {
+          "index": "ivf_flat",
+          "target_retrieval": {
+            "recall_at_1": 0.0048134777376654635,
+            "recall_at_5": 0.02286401925391095,
+            "recall_at_10": 0.031287605294825514,
+            "mrr_at_10": 0.011291138998720225,
+            "ndcg_at_10": 0.015986473076452713,
+            "queries": 831
+          },
+          "ann_recall_at_10_vs_flat": 0.879181708784597,
+          "mean_query_latency_ms": 0.010210970835816272,
+          "build_seconds": 0.014488582964986563,
+          "index_size_mb": 13.372477531433105,
+          "exact_flat_target_recall_at_10": 0.03489771359807461,
+          "direction": "image_to_text"
+        },
+        {
+          "index": "ivf_pq",
+          "target_retrieval": {
+            "recall_at_1": 0.0,
+            "recall_at_5": 0.009626955475330927,
+            "recall_at_10": 0.018050541516245487,
+            "mrr_at_10": 0.004121540312876053,
+            "ndcg_at_10": 0.007368630387077893,
+            "queries": 831
+          },
+          "ann_recall_at_10_vs_flat": 0.14560770156438027,
+          "mean_query_latency_ms": 0.005402386851976351,
+          "build_seconds": 0.058591875014826655,
+          "index_size_mb": 0.4144706726074219,
+          "exact_flat_target_recall_at_10": 0.03489771359807461,
+          "nprobe_sweep": [
+            {
+              "nprobe": 1,
+              "clusters_searched": 1,
+              "total_clusters": 82,
+              "target_retrieval": {
+                "recall_at_1": 0.0,
+                "recall_at_5": 0.006016847172081829,
+                "recall_at_10": 0.010830324909747292,
+                "mrr_at_10": 0.002941569728573339,
+                "ndcg_at_10": 0.004804890710322201,
+                "queries": 831
+              },
+              "ann_recall_at_10_vs_flat": 0.09963898916967509,
+              "mean_query_latency_ms": 0.0035553145145035825
+            },
+            {
+              "nprobe": 4,
+              "clusters_searched": 4,
+              "total_clusters": 82,
+              "target_retrieval": {
+                "recall_at_1": 0.0,
+                "recall_at_5": 0.009626955475330927,
+                "recall_at_10": 0.018050541516245487,
+                "mrr_at_10": 0.004342158042519053,
+                "ndcg_at_10": 0.007528811896955066,
+                "queries": 831
+              },
+              "ann_recall_at_10_vs_flat": 0.13778580024067388,
+              "mean_query_latency_ms": 0.0038674786556893164
+            },
+            {
+              "nprobe": 8,
+              "clusters_searched": 8,
+              "total_clusters": 82,
+              "target_retrieval": {
+                "recall_at_1": 0.0,
+                "recall_at_5": 0.009626955475330927,
+                "recall_at_10": 0.018050541516245487,
+                "mrr_at_10": 0.004121540312876053,
+                "ndcg_at_10": 0.007368630387077893,
+                "queries": 831
+              },
+              "ann_recall_at_10_vs_flat": 0.14428399518652227,
+              "mean_query_latency_ms": 0.004266536425884307
+            },
+            {
+              "nprobe": 16,
+              "clusters_searched": 16,
+              "total_clusters": 82,
+              "target_retrieval": {
+                "recall_at_1": 0.0,
+                "recall_at_5": 0.009626955475330927,
+                "recall_at_10": 0.018050541516245487,
+                "mrr_at_10": 0.004121540312876053,
+                "ndcg_at_10": 0.007368630387077893,
+                "queries": 831
+              },
+              "ann_recall_at_10_vs_flat": 0.14560770156438027,
+              "mean_query_latency_ms": 0.0053352086270221305
+            },
+            {
+              "nprobe": 82,
+              "clusters_searched": 82,
+              "total_clusters": 82,
+              "target_retrieval": {
+                "recall_at_1": 0.0,
+                "recall_at_5": 0.010830324909747292,
+                "recall_at_10": 0.019253910950661854,
+                "mrr_at_10": 0.004522663457681508,
+                "ndcg_at_10": 0.007970315104286075,
+                "queries": 831
+              },
+              "ann_recall_at_10_vs_flat": 0.14560770156438027,
+              "mean_query_latency_ms": 0.019491616542373753
+            }
+          ],
+          "direction": "image_to_text"
+        }
+      ],
+      "text_to_image": [
+        {
+          "index": "flat",
+          "target_retrieval": {
+            "recall_at_1": 0.0036101083032490976,
+            "recall_at_5": 0.013237063778580024,
+            "recall_at_10": 0.024067388688327317,
+            "mrr_at_10": 0.008372968120260537,
+            "ndcg_at_10": 0.011978920932031309,
+            "queries": 831
+          },
+          "ann_recall_at_10_vs_flat": 1.0,
+          "mean_query_latency_ms": 0.006217679578169875,
+          "build_seconds": 0.0009981668554246426,
+          "index_size_mb": 13.160199165344238,
+          "exact_flat_target_recall_at_10": 0.024067388688327317,
+          "direction": "text_to_image"
+        },
+        {
+          "index": "hnsw",
+          "target_retrieval": {
+            "recall_at_1": 0.0036101083032490976,
+            "recall_at_5": 0.012033694344163659,
+            "recall_at_10": 0.024067388688327317,
+            "mrr_at_10": 0.007913109086394286,
+            "ndcg_at_10": 0.01158903348232497,
+            "queries": 831
+          },
+          "ann_recall_at_10_vs_flat": 0.9256317689530686,
+          "mean_query_latency_ms": 0.009561341735573596,
+          "build_seconds": 0.11543216719292104,
+          "index_size_mb": 14.906183242797852,
+          "exact_flat_target_recall_at_10": 0.024067388688327317,
+          "direction": "text_to_image"
+        },
+        {
+          "index": "ivf_flat",
+          "target_retrieval": {
+            "recall_at_1": 0.0036101083032490976,
+            "recall_at_5": 0.013237063778580024,
+            "recall_at_10": 0.021660649819494584,
+            "mrr_at_10": 0.007669570034190973,
+            "ndcg_at_10": 0.010876401357534001,
+            "queries": 831
+          },
+          "ann_recall_at_10_vs_flat": 0.9198555956678701,
+          "mean_query_latency_ms": 0.011066776990585666,
+          "build_seconds": 0.019797208020463586,
+          "index_size_mb": 13.372477531433105,
+          "exact_flat_target_recall_at_10": 0.024067388688327317,
+          "direction": "text_to_image"
+        },
+        {
+          "index": "ivf_pq",
+          "target_retrieval": {
+            "recall_at_1": 0.0012033694344163659,
+            "recall_at_5": 0.0024067388688327317,
+            "recall_at_10": 0.007220216606498195,
+            "mrr_at_10": 0.002067216778408114,
+            "ndcg_at_10": 0.003208881794133648,
+            "queries": 831
+          },
+          "ann_recall_at_10_vs_flat": 0.20601684717208185,
+          "mean_query_latency_ms": 0.005546840979178603,
+          "build_seconds": 0.06652274983935058,
+          "index_size_mb": 0.4144706726074219,
+          "exact_flat_target_recall_at_10": 0.024067388688327317,
+          "nprobe_sweep": [
+            {
+              "nprobe": 1,
+              "clusters_searched": 1,
+              "total_clusters": 82,
+              "target_retrieval": {
+                "recall_at_1": 0.0012033694344163659,
+                "recall_at_5": 0.0012033694344163659,
+                "recall_at_10": 0.006016847172081829,
+                "mrr_at_10": 0.001817947395564724,
+                "ndcg_at_10": 0.0027330882909389694,
+                "queries": 831
+              },
+              "ann_recall_at_10_vs_flat": 0.1512635379061372,
+              "mean_query_latency_ms": 0.0038242276318631303
+            },
+            {
+              "nprobe": 4,
+              "clusters_searched": 4,
+              "total_clusters": 82,
+              "target_retrieval": {
+                "recall_at_1": 0.0012033694344163659,
+                "recall_at_5": 0.0024067388688327317,
+                "recall_at_10": 0.007220216606498195,
+                "mrr_at_10": 0.002117357171508796,
+                "ndcg_at_10": 0.003257909845063002,
+                "queries": 831
+              },
+              "ann_recall_at_10_vs_flat": 0.20072202166064984,
+              "mean_query_latency_ms": 0.003874599070665925
+            },
+            {
+              "nprobe": 8,
+              "clusters_searched": 8,
+              "total_clusters": 82,
+              "target_retrieval": {
+                "recall_at_1": 0.0012033694344163659,
+                "recall_at_5": 0.0024067388688327317,
+                "recall_at_10": 0.007220216606498195,
+                "mrr_at_10": 0.0020887055183084063,
+                "ndcg_at_10": 0.0032303841485832323,
+                "queries": 831
+              },
+              "ann_recall_at_10_vs_flat": 0.2045728038507822,
+              "mean_query_latency_ms": 0.004362013464441655
+            },
+            {
+              "nprobe": 16,
+              "clusters_searched": 16,
+              "total_clusters": 82,
+              "target_retrieval": {
+                "recall_at_1": 0.0012033694344163659,
+                "recall_at_5": 0.0024067388688327317,
+                "recall_at_10": 0.007220216606498195,
+                "mrr_at_10": 0.002067216778408114,
+                "ndcg_at_10": 0.003208881794133648,
+                "queries": 831
+              },
+              "ann_recall_at_10_vs_flat": 0.20601684717208185,
+              "mean_query_latency_ms": 0.005469173495573688
+            },
+            {
+              "nprobe": 82,
+              "clusters_searched": 82,
+              "total_clusters": 82,
+              "target_retrieval": {
+                "recall_at_1": 0.0012033694344163659,
+                "recall_at_5": 0.0024067388688327317,
+                "recall_at_10": 0.007220216606498195,
+                "mrr_at_10": 0.002067216778408114,
+                "ndcg_at_10": 0.003208881794133648,
+                "queries": 831
+              },
+              "ann_recall_at_10_vs_flat": 0.20637785800240677,
+              "mean_query_latency_ms": 0.019686612570669535
+            }
+          ],
+          "direction": "text_to_image"
+        }
+      ]
+    },
+    {
+      "representation": "question_only",
+      "image_to_text": [
+        {
+          "index": "flat",
+          "target_retrieval": {
+            "recall_at_1": 0.0036101083032490976,
+            "recall_at_5": 0.02045728038507822,
+            "recall_at_10": 0.04091456077015644,
+            "mrr_at_10": 0.011844593433041084,
+            "ndcg_at_10": 0.018508089779023608,
+            "queries": 831
+          },
+          "ann_recall_at_10_vs_flat": 1.0,
+          "mean_query_latency_ms": 0.0061713398359133165,
+          "build_seconds": 0.001517582917585969,
+          "index_size_mb": 13.160199165344238,
+          "exact_flat_target_recall_at_10": 0.04091456077015644,
+          "direction": "image_to_text"
+        },
+        {
+          "index": "hnsw",
+          "target_retrieval": {
+            "recall_at_1": 0.0036101083032490976,
+            "recall_at_5": 0.02527075812274368,
+            "recall_at_10": 0.03730445246690734,
+            "mrr_at_10": 0.011765801386740014,
+            "ndcg_at_10": 0.01767623742129782,
+            "queries": 831
+          },
+          "ann_recall_at_10_vs_flat": 0.7074608904933816,
+          "mean_query_latency_ms": 0.006794654926740162,
+          "build_seconds": 0.10083258408121765,
+          "index_size_mb": 14.906183242797852,
+          "exact_flat_target_recall_at_10": 0.04091456077015644,
+          "direction": "image_to_text"
+        },
+        {
+          "index": "ivf_flat",
+          "target_retrieval": {
+            "recall_at_1": 0.0036101083032490976,
+            "recall_at_5": 0.01684717208182912,
+            "recall_at_10": 0.036101083032490974,
+            "mrr_at_10": 0.010514201669436327,
+            "ndcg_at_10": 0.016341521467443488,
+            "queries": 831
+          },
+          "ann_recall_at_10_vs_flat": 0.8091456077015645,
+          "mean_query_latency_ms": 0.010157691395508683,
+          "build_seconds": 0.01462062494829297,
+          "index_size_mb": 13.372477531433105,
+          "exact_flat_target_recall_at_10": 0.04091456077015644,
+          "direction": "image_to_text"
+        },
+        {
+          "index": "ivf_pq",
+          "target_retrieval": {
+            "recall_at_1": 0.0024067388688327317,
+            "recall_at_5": 0.009626955475330927,
+            "recall_at_10": 0.01684717208182912,
+            "mrr_at_10": 0.0056324374916432675,
+            "ndcg_at_10": 0.008176636314791333,
+            "queries": 831
+          },
+          "ann_recall_at_10_vs_flat": 0.13405535499398316,
+          "mean_query_latency_ms": 0.0054640892700311226,
+          "build_seconds": 0.10005737491883337,
+          "index_size_mb": 0.4144706726074219,
+          "exact_flat_target_recall_at_10": 0.04091456077015644,
+          "nprobe_sweep": [
+            {
+              "nprobe": 1,
+              "clusters_searched": 1,
+              "total_clusters": 82,
+              "target_retrieval": {
+                "recall_at_1": 0.0024067388688327317,
+                "recall_at_5": 0.00842358604091456,
+                "recall_at_10": 0.013237063778580024,
+                "mrr_at_10": 0.005535499398315282,
+                "ndcg_at_10": 0.007322435708813723,
+                "queries": 831
+              },
+              "ann_recall_at_10_vs_flat": 0.0759326113116727,
+              "mean_query_latency_ms": 0.003519986064658555
+            },
+            {
+              "nprobe": 4,
+              "clusters_searched": 4,
+              "total_clusters": 82,
+              "target_retrieval": {
+                "recall_at_1": 0.0024067388688327317,
+                "recall_at_5": 0.009626955475330927,
+                "recall_at_10": 0.01684717208182912,
+                "mrr_at_10": 0.005859740607033026,
+                "ndcg_at_10": 0.008379192733816003,
+                "queries": 831
+              },
+              "ann_recall_at_10_vs_flat": 0.12093862815884476,
+              "mean_query_latency_ms": 0.003945677755254844
+            },
+            {
+              "nprobe": 8,
+              "clusters_searched": 8,
+              "total_clusters": 82,
+              "target_retrieval": {
+                "recall_at_1": 0.0024067388688327317,
+                "recall_at_5": 0.009626955475330927,
+                "recall_at_10": 0.01684717208182912,
+                "mrr_at_10": 0.00579288674956545,
+                "ndcg_at_10": 0.008312794188155302,
+                "queries": 831
+              },
+              "ann_recall_at_10_vs_flat": 0.13321299638989173,
+              "mean_query_latency_ms": 0.004211672728547264
+            },
+            {
+              "nprobe": 16,
+              "clusters_searched": 16,
+              "total_clusters": 82,
+              "target_retrieval": {
+                "recall_at_1": 0.0024067388688327317,
+                "recall_at_5": 0.009626955475330927,
+                "recall_at_10": 0.01684717208182912,
+                "mrr_at_10": 0.0056324374916432675,
+                "ndcg_at_10": 0.008176636314791333,
+                "queries": 831
+              },
+              "ann_recall_at_10_vs_flat": 0.13405535499398316,
+              "mean_query_latency_ms": 0.005234125441233891
+            },
+            {
+              "nprobe": 82,
+              "clusters_searched": 82,
+              "total_clusters": 82,
+              "target_retrieval": {
+                "recall_at_1": 0.0024067388688327317,
+                "recall_at_5": 0.009626955475330927,
+                "recall_at_10": 0.01684717208182912,
+                "mrr_at_10": 0.0056324374916432675,
+                "ndcg_at_10": 0.008176636314791333,
+                "queries": 831
+              },
+              "ann_recall_at_10_vs_flat": 0.1345367027677497,
+              "mean_query_latency_ms": 0.019245326830574033
+            }
+          ],
+          "direction": "image_to_text"
+        }
+      ],
+      "text_to_image": [
+        {
+          "index": "flat",
+          "target_retrieval": {
+            "recall_at_1": 0.0048134777376654635,
+            "recall_at_5": 0.018050541516245487,
+            "recall_at_10": 0.027677496991576414,
+            "mrr_at_10": 0.010241533436479286,
+            "ndcg_at_10": 0.014269915104959377,
+            "queries": 831
+          },
+          "ann_recall_at_10_vs_flat": 1.0,
+          "mean_query_latency_ms": 0.006102477105067668,
+          "build_seconds": 0.0010335000697523355,
+          "index_size_mb": 13.160199165344238,
+          "exact_flat_target_recall_at_10": 0.027677496991576414,
+          "direction": "text_to_image"
+        },
+        {
+          "index": "hnsw",
+          "target_retrieval": {
+            "recall_at_1": 0.0048134777376654635,
+            "recall_at_5": 0.018050541516245487,
+            "recall_at_10": 0.02888086642599278,
+            "mrr_at_10": 0.010417263576108341,
+            "ndcg_at_10": 0.014674089616132377,
+            "queries": 831
+          },
+          "ann_recall_at_10_vs_flat": 0.9283995186522263,
+          "mean_query_latency_ms": 0.009829462556309648,
+          "build_seconds": 0.10492070904001594,
+          "index_size_mb": 14.906183242797852,
+          "exact_flat_target_recall_at_10": 0.027677496991576414,
+          "direction": "text_to_image"
+        },
+        {
+          "index": "ivf_flat",
+          "target_retrieval": {
+            "recall_at_1": 0.0048134777376654635,
+            "recall_at_5": 0.01684717208182912,
+            "recall_at_10": 0.026474127557160047,
+            "mrr_at_10": 0.010050999942696691,
+            "ndcg_at_10": 0.013864218177383663,
+            "queries": 831
+          },
+          "ann_recall_at_10_vs_flat": 0.915282791817088,
+          "mean_query_latency_ms": 0.009991606769166555,
+          "build_seconds": 0.01637129089795053,
+          "index_size_mb": 13.372477531433105,
+          "exact_flat_target_recall_at_10": 0.027677496991576414,
+          "direction": "text_to_image"
+        },
+        {
+          "index": "ivf_pq",
+          "target_retrieval": {
+            "recall_at_1": 0.0024067388688327317,
+            "recall_at_5": 0.0036101083032490976,
+            "recall_at_10": 0.013237063778580024,
+            "mrr_at_10": 0.004207972800030562,
+            "ndcg_at_10": 0.006235367312973074,
+            "queries": 831
+          },
+          "ann_recall_at_10_vs_flat": 0.22226233453670274,
+          "mean_query_latency_ms": 0.005162906049606172,
+          "build_seconds": 0.05784741695970297,
+          "index_size_mb": 0.4144706726074219,
+          "exact_flat_target_recall_at_10": 0.027677496991576414,
+          "nprobe_sweep": [
+            {
+              "nprobe": 1,
+              "clusters_searched": 1,
+              "total_clusters": 82,
+              "target_retrieval": {
+                "recall_at_1": 0.0012033694344163659,
+                "recall_at_5": 0.0048134777376654635,
+                "recall_at_10": 0.010830324909747292,
+                "mrr_at_10": 0.0033407827631654345,
+                "ndcg_at_10": 0.005064744021397457,
+                "queries": 831
+              },
+              "ann_recall_at_10_vs_flat": 0.18074608904933814,
+              "mean_query_latency_ms": 0.0037450765323445256
+            },
+            {
+              "nprobe": 4,
+              "clusters_searched": 4,
+              "total_clusters": 82,
+              "target_retrieval": {
+                "recall_at_1": 0.0024067388688327317,
+                "recall_at_5": 0.0036101083032490976,
+                "recall_at_10": 0.013237063778580024,
+                "mrr_at_10": 0.004207972800030562,
+                "ndcg_at_10": 0.006235367312973074,
+                "queries": 831
+              },
+              "ann_recall_at_10_vs_flat": 0.21540312876052947,
+              "mean_query_latency_ms": 0.003576835126545455
+            },
+            {
+              "nprobe": 8,
+              "clusters_searched": 8,
+              "total_clusters": 82,
+              "target_retrieval": {
+                "recall_at_1": 0.0024067388688327317,
+                "recall_at_5": 0.0036101083032490976,
+                "recall_at_10": 0.013237063778580024,
+                "mrr_at_10": 0.004207972800030562,
+                "ndcg_at_10": 0.006235367312973074,
+                "queries": 831
+              },
+              "ann_recall_at_10_vs_flat": 0.22081829121540314,
+              "mean_query_latency_ms": 0.0040524866696442655
+            },
+            {
+              "nprobe": 16,
+              "clusters_searched": 16,
+              "total_clusters": 82,
+              "target_retrieval": {
+                "recall_at_1": 0.0024067388688327317,
+                "recall_at_5": 0.0036101083032490976,
+                "recall_at_10": 0.013237063778580024,
+                "mrr_at_10": 0.004207972800030562,
+                "ndcg_at_10": 0.006235367312973074,
+                "queries": 831
+              },
+              "ann_recall_at_10_vs_flat": 0.22226233453670274,
+              "mean_query_latency_ms": 0.005151103020933704
+            },
+            {
+              "nprobe": 82,
+              "clusters_searched": 82,
+              "total_clusters": 82,
+              "target_retrieval": {
+                "recall_at_1": 0.0024067388688327317,
+                "recall_at_5": 0.0036101083032490976,
+                "recall_at_10": 0.013237063778580024,
+                "mrr_at_10": 0.004207972800030562,
+                "ndcg_at_10": 0.006235367312973074,
+                "queries": 831
+              },
+              "ann_recall_at_10_vs_flat": 0.2226233453670277,
+              "mean_query_latency_ms": 0.019487956254132244
+            }
+          ],
+          "direction": "text_to_image"
+        }
+      ]
+    },
+    {
+      "representation": "answer_only",
+      "image_to_text": [
+        {
+          "index": "flat",
+          "target_retrieval": {
+            "recall_at_1": 0.009626955475330927,
+            "recall_at_5": 0.018050541516245487,
+            "recall_at_10": 0.0421179302045728,
+            "mrr_at_10": 0.015639027371879357,
+            "ndcg_at_10": 0.021574692592209784,
+            "queries": 831
+          },
+          "ann_recall_at_10_vs_flat": 1.0,
+          "mean_query_latency_ms": 0.0062493182086664845,
+          "build_seconds": 0.0009820000268518925,
+          "index_size_mb": 13.160199165344238,
+          "exact_flat_target_recall_at_10": 0.0421179302045728,
+          "direction": "image_to_text"
+        },
+        {
+          "index": "hnsw",
+          "target_retrieval": {
+            "recall_at_1": 0.009626955475330927,
+            "recall_at_5": 0.02286401925391095,
+            "recall_at_10": 0.03850782190132371,
+            "mrr_at_10": 0.016509082574064523,
+            "ndcg_at_10": 0.021578515036252993,
+            "queries": 831
+          },
+          "ann_recall_at_10_vs_flat": 0.6772563176895307,
+          "mean_query_latency_ms": 0.007676083267308888,
+          "build_seconds": 0.10004904214292765,
+          "index_size_mb": 14.906183242797852,
+          "exact_flat_target_recall_at_10": 0.0421179302045728,
+          "direction": "image_to_text"
+        },
+        {
+          "index": "ivf_flat",
+          "target_retrieval": {
+            "recall_at_1": 0.00842358604091456,
+            "recall_at_5": 0.01444043321299639,
+            "recall_at_10": 0.032490974729241874,
+            "mrr_at_10": 0.012826867610261113,
+            "ndcg_at_10": 0.017258408025133544,
+            "queries": 831
+          },
+          "ann_recall_at_10_vs_flat": 0.8338146811071,
+          "mean_query_latency_ms": 0.013454392368576875,
+          "build_seconds": 0.016583124874159694,
+          "index_size_mb": 13.372477531433105,
+          "exact_flat_target_recall_at_10": 0.0421179302045728,
+          "direction": "image_to_text"
+        },
+        {
+          "index": "ivf_pq",
+          "target_retrieval": {
+            "recall_at_1": 0.0024067388688327317,
+            "recall_at_5": 0.015643802647412757,
+            "recall_at_10": 0.02286401925391095,
+            "mrr_at_10": 0.007333868164193074,
+            "ndcg_at_10": 0.010955550904930493,
+            "queries": 831
+          },
+          "ann_recall_at_10_vs_flat": 0.1394705174488568,
+          "mean_query_latency_ms": 0.006202266469741269,
+          "build_seconds": 0.07833087490871549,
+          "index_size_mb": 0.4144706726074219,
+          "exact_flat_target_recall_at_10": 0.0421179302045728,
+          "nprobe_sweep": [
+            {
+              "nprobe": 1,
+              "clusters_searched": 1,
+              "total_clusters": 82,
+              "target_retrieval": {
+                "recall_at_1": 0.0012033694344163659,
+                "recall_at_5": 0.015643802647412757,
+                "recall_at_10": 0.02045728038507822,
+                "mrr_at_10": 0.006036903329322101,
+                "ndcg_at_10": 0.00944144356820428,
+                "queries": 831
+              },
+              "ann_recall_at_10_vs_flat": 0.09963898916967509,
+              "mean_query_latency_ms": 0.003801865411292488
+            },
+            {
+              "nprobe": 4,
+              "clusters_searched": 4,
+              "total_clusters": 82,
+              "target_retrieval": {
+                "recall_at_1": 0.0012033694344163659,
+                "recall_at_5": 0.013237063778580024,
+                "recall_at_10": 0.02045728038507822,
+                "mrr_at_10": 0.005767577789238439,
+                "ndcg_at_10": 0.009189369602486872,
+                "queries": 831
+              },
+              "ann_recall_at_10_vs_flat": 0.1299638989169675,
+              "mean_query_latency_ms": 0.0037922282959866895
+            },
+            {
+              "nprobe": 8,
+              "clusters_searched": 8,
+              "total_clusters": 82,
+              "target_retrieval": {
+                "recall_at_1": 0.0024067388688327317,
+                "recall_at_5": 0.01444043321299639,
+                "recall_at_10": 0.021660649819494584,
+                "mrr_at_10": 0.006932745019387619,
+                "ndcg_at_10": 0.01035386618772231,
+                "queries": 831
+              },
+              "ann_recall_at_10_vs_flat": 0.13730445246690734,
+              "mean_query_latency_ms": 0.004581247302832442
+            },
+            {
+              "nprobe": 16,
+              "clusters_searched": 16,
+              "total_clusters": 82,
+              "target_retrieval": {
+                "recall_at_1": 0.0024067388688327317,
+                "recall_at_5": 0.015643802647412757,
+                "recall_at_10": 0.02286401925391095,
+                "mrr_at_10": 0.007333868164193074,
+                "ndcg_at_10": 0.010955550904930493,
+                "queries": 831
+              },
+              "ann_recall_at_10_vs_flat": 0.1394705174488568,
+              "mean_query_latency_ms": 0.006237474833889702
+            },
+            {
+              "nprobe": 82,
+              "clusters_searched": 82,
+              "total_clusters": 82,
+              "target_retrieval": {
+                "recall_at_1": 0.0024067388688327317,
+                "recall_at_5": 0.015643802647412757,
+                "recall_at_10": 0.02286401925391095,
+                "mrr_at_10": 0.007333868164193074,
+                "ndcg_at_10": 0.010955550904930493,
+                "queries": 831
+              },
+              "ann_recall_at_10_vs_flat": 0.13959085439229843,
+              "mean_query_latency_ms": 0.021329221890613922
+            }
+          ],
+          "direction": "image_to_text"
+        }
+      ],
+      "text_to_image": [
+        {
+          "index": "flat",
+          "target_retrieval": {
+            "recall_at_1": 0.0048134777376654635,
+            "recall_at_5": 0.019253910950661854,
+            "recall_at_10": 0.02888086642599278,
+            "mrr_at_10": 0.011272515424139972,
+            "ndcg_at_10": 0.015381805750548814,
+            "queries": 831
+          },
+          "ann_recall_at_10_vs_flat": 1.0,
+          "mean_query_latency_ms": 0.006630074033327625,
+          "build_seconds": 0.00130070885643363,
+          "index_size_mb": 13.160199165344238,
+          "exact_flat_target_recall_at_10": 0.02888086642599278,
+          "direction": "text_to_image"
+        },
+        {
+          "index": "hnsw",
+          "target_retrieval": {
+            "recall_at_1": 0.0048134777376654635,
+            "recall_at_5": 0.018050541516245487,
+            "recall_at_10": 0.02888086642599278,
+            "mrr_at_10": 0.010953527018508966,
+            "ndcg_at_10": 0.015089099960715524,
+            "queries": 831
+          },
+          "ann_recall_at_10_vs_flat": 0.9283995186522263,
+          "mean_query_latency_ms": 0.009195698216718886,
+          "build_seconds": 0.10493116592988372,
+          "index_size_mb": 14.906183242797852,
+          "exact_flat_target_recall_at_10": 0.02888086642599278,
+          "direction": "text_to_image"
+        },
+        {
+          "index": "ivf_flat",
+          "target_retrieval": {
+            "recall_at_1": 0.0048134777376654635,
+            "recall_at_5": 0.02045728038507822,
+            "recall_at_10": 0.030084235860409144,
+            "mrr_at_10": 0.011324565927454013,
+            "ndcg_at_10": 0.01567600998317973,
+            "queries": 831
+          },
+          "ann_recall_at_10_vs_flat": 0.9018050541516247,
+          "mean_query_latency_ms": 0.010596300115546594,
+          "build_seconds": 0.015358207980170846,
+          "index_size_mb": 13.372477531433105,
+          "exact_flat_target_recall_at_10": 0.02888086642599278,
+          "direction": "text_to_image"
+        },
+        {
+          "index": "ivf_pq",
+          "target_retrieval": {
+            "recall_at_1": 0.0024067388688327317,
+            "recall_at_5": 0.010830324909747292,
+            "recall_at_10": 0.019253910950661854,
+            "mrr_at_10": 0.005577044295455848,
+            "ndcg_at_10": 0.008704928110888395,
+            "queries": 831
+          },
+          "ann_recall_at_10_vs_flat": 0.23670276774969914,
+          "mean_query_latency_ms": 0.00557183130015535,
+          "build_seconds": 0.07019241689704359,
+          "index_size_mb": 0.4144706726074219,
+          "exact_flat_target_recall_at_10": 0.02888086642599278,
+          "nprobe_sweep": [
+            {
+              "nprobe": 1,
+              "clusters_searched": 1,
+              "total_clusters": 82,
+              "target_retrieval": {
+                "recall_at_1": 0.0012033694344163659,
+                "recall_at_5": 0.00842358604091456,
+                "recall_at_10": 0.015643802647412757,
+                "mrr_at_10": 0.004061371841155234,
+                "ndcg_at_10": 0.006718330398925377,
+                "queries": 831
+              },
+              "ann_recall_at_10_vs_flat": 0.16353790613718414,
+              "mean_query_latency_ms": 0.004174338124701406
+            },
+            {
+              "nprobe": 4,
+              "clusters_searched": 4,
+              "total_clusters": 82,
+              "target_retrieval": {
+                "recall_at_1": 0.0024067388688327317,
+                "recall_at_5": 0.009626955475330927,
+                "recall_at_10": 0.01684717208182912,
+                "mrr_at_10": 0.005117662789142933,
+                "ndcg_at_10": 0.007799940479046478,
+                "queries": 831
+              },
+              "ann_recall_at_10_vs_flat": 0.22815884476534296,
+              "mean_query_latency_ms": 0.003819454631686354
+            },
+            {
+              "nprobe": 8,
+              "clusters_searched": 8,
+              "total_clusters": 82,
+              "target_retrieval": {
+                "recall_at_1": 0.0024067388688327317,
+                "recall_at_5": 0.010830324909747292,
+                "recall_at_10": 0.019253910950661854,
+                "mrr_at_10": 0.005590415066949363,
+                "ndcg_at_10": 0.0087193266299571,
+                "queries": 831
+              },
+              "ann_recall_at_10_vs_flat": 0.2351383874849579,
+              "mean_query_latency_ms": 0.004825832167579809
+            },
+            {
+              "nprobe": 16,
+              "clusters_searched": 16,
+              "total_clusters": 82,
+              "target_retrieval": {
+                "recall_at_1": 0.0024067388688327317,
+                "recall_at_5": 0.010830324909747292,
+                "recall_at_10": 0.019253910950661854,
+                "mrr_at_10": 0.005577044295455848,
+                "ndcg_at_10": 0.008704928110888395,
+                "queries": 831
+              },
+              "ann_recall_at_10_vs_flat": 0.23670276774969914,
+              "mean_query_latency_ms": 0.005606197383339942
+            },
+            {
+              "nprobe": 82,
+              "clusters_searched": 82,
+              "total_clusters": 82,
+              "target_retrieval": {
+                "recall_at_1": 0.0024067388688327317,
+                "recall_at_5": 0.010830324909747292,
+                "recall_at_10": 0.019253910950661854,
+                "mrr_at_10": 0.005577044295455848,
+                "ndcg_at_10": 0.008704928110888395,
+                "queries": 831
+              },
+              "ann_recall_at_10_vs_flat": 0.23598074608904937,
+              "mean_query_latency_ms": 0.020808604109929213
+            }
+          ],
+          "direction": "text_to_image"
+        }
+      ]
+    },
+    {
+      "representation": "individual_qa_mean",
+      "image_to_text": [
+        {
+          "index": "flat",
+          "target_retrieval": {
+            "recall_at_1": 0.007220216606498195,
+            "recall_at_5": 0.019253910950661854,
+            "recall_at_10": 0.027677496991576414,
+            "mrr_at_10": 0.012536530857830496,
+            "ndcg_at_10": 0.016044066601067785,
+            "queries": 831
+          },
+          "ann_recall_at_10_vs_flat": 1.0,
+          "mean_query_latency_ms": 0.006683664474855978,
+          "build_seconds": 0.0010150419548153877,
+          "index_size_mb": 13.160199165344238,
+          "exact_flat_target_recall_at_10": 0.027677496991576414,
+          "direction": "image_to_text"
+        },
+        {
+          "index": "hnsw",
+          "target_retrieval": {
+            "recall_at_1": 0.009626955475330927,
+            "recall_at_5": 0.018050541516245487,
+            "recall_at_10": 0.02888086642599278,
+            "mrr_at_10": 0.014228888506866846,
+            "ndcg_at_10": 0.017612667077318324,
+            "queries": 831
+          },
+          "ann_recall_at_10_vs_flat": 0.645367027677497,
+          "mean_query_latency_ms": 0.005745948443612897,
+          "build_seconds": 0.10114833409897983,
+          "index_size_mb": 14.906183242797852,
+          "exact_flat_target_recall_at_10": 0.027677496991576414,
+          "direction": "image_to_text"
+        },
+        {
+          "index": "ivf_flat",
+          "target_retrieval": {
+            "recall_at_1": 0.006016847172081829,
+            "recall_at_5": 0.01684717208182912,
+            "recall_at_10": 0.024067388688327317,
+            "mrr_at_10": 0.010597768991270797,
+            "ndcg_at_10": 0.013719205290315154,
+            "queries": 831
+          },
+          "ann_recall_at_10_vs_flat": 0.8782190132370639,
+          "mean_query_latency_ms": 0.010490272962964542,
+          "build_seconds": 0.01538104098290205,
+          "index_size_mb": 13.372477531433105,
+          "exact_flat_target_recall_at_10": 0.027677496991576414,
+          "direction": "image_to_text"
+        },
+        {
+          "index": "ivf_pq",
+          "target_retrieval": {
+            "recall_at_1": 0.0024067388688327317,
+            "recall_at_5": 0.006016847172081829,
+            "recall_at_10": 0.012033694344163659,
+            "mrr_at_10": 0.004122972895536073,
+            "ndcg_at_10": 0.005908736308954553,
+            "queries": 831
+          },
+          "ann_recall_at_10_vs_flat": 0.1233453670276775,
+          "mean_query_latency_ms": 0.005491676535255642,
+          "build_seconds": 0.06346320896409452,
+          "index_size_mb": 0.4144706726074219,
+          "exact_flat_target_recall_at_10": 0.027677496991576414,
+          "nprobe_sweep": [
+            {
+              "nprobe": 1,
+              "clusters_searched": 1,
+              "total_clusters": 82,
+              "target_retrieval": {
+                "recall_at_1": 0.0,
+                "recall_at_5": 0.0024067388688327317,
+                "recall_at_10": 0.0036101083032490976,
+                "mrr_at_10": 0.001014268523293794,
+                "ndcg_at_10": 0.0016258915693614109,
+                "queries": 831
+              },
+              "ann_recall_at_10_vs_flat": 0.0753309265944645,
+              "mean_query_latency_ms": 0.003308453569110263
+            },
+            {
+              "nprobe": 4,
+              "clusters_searched": 4,
+              "total_clusters": 82,
+              "target_retrieval": {
+                "recall_at_1": 0.0024067388688327317,
+                "recall_at_5": 0.0048134777376654635,
+                "recall_at_10": 0.009626955475330927,
+                "mrr_at_10": 0.003888984394399557,
+                "ndcg_at_10": 0.00518577987072842,
+                "queries": 831
+              },
+              "ann_recall_at_10_vs_flat": 0.11552346570397112,
+              "mean_query_latency_ms": 0.004100310868358354
+            },
+            {
+              "nprobe": 8,
+              "clusters_searched": 8,
+              "total_clusters": 82,
+              "target_retrieval": {
+                "recall_at_1": 0.0024067388688327317,
+                "recall_at_5": 0.007220216606498195,
+                "recall_at_10": 0.013237063778580024,
+                "mrr_at_10": 0.004524096040341528,
+                "ndcg_at_10": 0.006510421026162737,
+                "queries": 831
+              },
+              "ann_recall_at_10_vs_flat": 0.12093862815884476,
+              "mean_query_latency_ms": 0.0040629865191473425
+            },
+            {
+              "nprobe": 16,
+              "clusters_searched": 16,
+              "total_clusters": 82,
+              "target_retrieval": {
+                "recall_at_1": 0.0024067388688327317,
+                "recall_at_5": 0.006016847172081829,
+                "recall_at_10": 0.012033694344163659,
+                "mrr_at_10": 0.004122972895536073,
+                "ndcg_at_10": 0.005908736308954553,
+                "queries": 831
+              },
+              "ann_recall_at_10_vs_flat": 0.1233453670276775,
+              "mean_query_latency_ms": 0.005379021078097118
+            },
+            {
+              "nprobe": 82,
+              "clusters_searched": 82,
+              "total_clusters": 82,
+              "target_retrieval": {
+                "recall_at_1": 0.0024067388688327317,
+                "recall_at_5": 0.006016847172081829,
+                "recall_at_10": 0.012033694344163659,
+                "mrr_at_10": 0.004122972895536073,
+                "ndcg_at_10": 0.005908736308954553,
+                "queries": 831
+              },
+              "ann_recall_at_10_vs_flat": 0.12322503008423587,
+              "mean_query_latency_ms": 0.01943050536285597
+            }
+          ],
+          "direction": "image_to_text"
+        }
+      ],
+      "text_to_image": [
+        {
+          "index": "flat",
+          "target_retrieval": {
+            "recall_at_1": 0.0012033694344163659,
+            "recall_at_5": 0.006016847172081829,
+            "recall_at_10": 0.010830324909747292,
+            "mrr_at_10": 0.0037820182224514356,
+            "ndcg_at_10": 0.005430813885955621,
+            "queries": 831
+          },
+          "ann_recall_at_10_vs_flat": 1.0,
+          "mean_query_latency_ms": 0.006660228655656753,
+          "build_seconds": 0.0010908751282840967,
+          "index_size_mb": 13.160199165344238,
+          "exact_flat_target_recall_at_10": 0.010830324909747292,
+          "direction": "text_to_image"
+        },
+        {
+          "index": "hnsw",
+          "target_retrieval": {
+            "recall_at_1": 0.0012033694344163659,
+            "recall_at_5": 0.006016847172081829,
+            "recall_at_10": 0.010830324909747292,
+            "mrr_at_10": 0.003701793593490344,
+            "ndcg_at_10": 0.005350016821226217,
+            "queries": 831
+          },
+          "ann_recall_at_10_vs_flat": 0.8919374247894104,
+          "mean_query_latency_ms": 0.008102828215372835,
+          "build_seconds": 0.11228075018152595,
+          "index_size_mb": 14.906183242797852,
+          "exact_flat_target_recall_at_10": 0.010830324909747292,
+          "direction": "text_to_image"
+        },
+        {
+          "index": "ivf_flat",
+          "target_retrieval": {
+            "recall_at_1": 0.0012033694344163659,
+            "recall_at_5": 0.0048134777376654635,
+            "recall_at_10": 0.00842358604091456,
+            "mrr_at_10": 0.0030084235860409142,
+            "ndcg_at_10": 0.004270449160438424,
+            "queries": 831
+          },
+          "ann_recall_at_10_vs_flat": 0.899037304452467,
+          "mean_query_latency_ms": 0.010444915536275553,
+          "build_seconds": 0.018327834084630013,
+          "index_size_mb": 13.372477531433105,
+          "exact_flat_target_recall_at_10": 0.010830324909747292,
+          "direction": "text_to_image"
+        },
+        {
+          "index": "ivf_pq",
+          "target_retrieval": {
+            "recall_at_1": 0.0,
+            "recall_at_5": 0.006016847172081829,
+            "recall_at_10": 0.00842358604091456,
+            "mrr_at_10": 0.002156036903329322,
+            "ndcg_at_10": 0.003621137269728228,
+            "queries": 831
+          },
+          "ann_recall_at_10_vs_flat": 0.16991576413959084,
+          "mean_query_latency_ms": 0.0057567592383004846,
+          "build_seconds": 0.0654136249795556,
+          "index_size_mb": 0.4144706726074219,
+          "exact_flat_target_recall_at_10": 0.010830324909747292,
+          "nprobe_sweep": [
+            {
+              "nprobe": 1,
+              "clusters_searched": 1,
+              "total_clusters": 82,
+              "target_retrieval": {
+                "recall_at_1": 0.0,
+                "recall_at_5": 0.0,
+                "recall_at_10": 0.0048134777376654635,
+                "mrr_at_10": 0.0006647183542490402,
+                "ndcg_at_10": 0.0015787469074519573,
+                "queries": 831
+              },
+              "ann_recall_at_10_vs_flat": 0.11528279181708787,
+              "mean_query_latency_ms": 0.0032783996999694123
+            },
+            {
+              "nprobe": 4,
+              "clusters_searched": 4,
+              "total_clusters": 82,
+              "target_retrieval": {
+                "recall_at_1": 0.0,
+                "recall_at_5": 0.0048134777376654635,
+                "recall_at_10": 0.00842358604091456,
+                "mrr_at_10": 0.0018967394418657956,
+                "ndcg_at_10": 0.003388806683525451,
+                "queries": 831
+              },
+              "ann_recall_at_10_vs_flat": 0.1602888086642599,
+              "mean_query_latency_ms": 0.004042649560940825
+            },
+            {
+              "nprobe": 8,
+              "clusters_searched": 8,
+              "total_clusters": 82,
+              "target_retrieval": {
+                "recall_at_1": 0.0,
+                "recall_at_5": 0.006016847172081829,
+                "recall_at_10": 0.00842358604091456,
+                "mrr_at_10": 0.002156036903329322,
+                "ndcg_at_10": 0.003621137269728228,
+                "queries": 831
+              },
+              "ann_recall_at_10_vs_flat": 0.16726835138387486,
+              "mean_query_latency_ms": 0.004679312375872861
+            },
+            {
+              "nprobe": 16,
+              "clusters_searched": 16,
+              "total_clusters": 82,
+              "target_retrieval": {
+                "recall_at_1": 0.0,
+                "recall_at_5": 0.006016847172081829,
+                "recall_at_10": 0.00842358604091456,
+                "mrr_at_10": 0.002156036903329322,
+                "ndcg_at_10": 0.003621137269728228,
+                "queries": 831
+              },
+              "ann_recall_at_10_vs_flat": 0.16991576413959084,
+              "mean_query_latency_ms": 0.0059411556725575175
+            },
+            {
+              "nprobe": 82,
+              "clusters_searched": 82,
+              "total_clusters": 82,
+              "target_retrieval": {
+                "recall_at_1": 0.0,
+                "recall_at_5": 0.006016847172081829,
+                "recall_at_10": 0.00842358604091456,
+                "mrr_at_10": 0.002156036903329322,
+                "ndcg_at_10": 0.003621137269728228,
+                "queries": 831
+              },
+              "ann_recall_at_10_vs_flat": 0.1700361010830325,
+              "mean_query_latency_ms": 0.020419695346238526
+            }
+          ],
+          "direction": "text_to_image"
+        }
+      ]
+    },
+    {
+      "representation": "individual_qa_weighted",
+      "image_to_text": [
+        {
+          "index": "flat",
+          "target_retrieval": {
+            "recall_at_1": 0.007220216606498195,
+            "recall_at_5": 0.019253910950661854,
+            "recall_at_10": 0.027677496991576414,
+            "mrr_at_10": 0.011986896643936354,
+            "ndcg_at_10": 0.015631469891804643,
+            "queries": 831
+          },
+          "ann_recall_at_10_vs_flat": 1.0,
+          "mean_query_latency_ms": 0.006650993096161405,
+          "build_seconds": 0.0012890829239040613,
+          "index_size_mb": 13.160199165344238,
+          "exact_flat_target_recall_at_10": 0.027677496991576414,
+          "direction": "image_to_text"
+        },
+        {
+          "index": "hnsw",
+          "target_retrieval": {
+            "recall_at_1": 0.0048134777376654635,
+            "recall_at_5": 0.01684717208182912,
+            "recall_at_10": 0.026474127557160047,
+            "mrr_at_10": 0.009562966783183389,
+            "ndcg_at_10": 0.013460655291296957,
+            "queries": 831
+          },
+          "ann_recall_at_10_vs_flat": 0.6223826714801445,
+          "mean_query_latency_ms": 0.0058974331596734,
+          "build_seconds": 0.09652470820583403,
+          "index_size_mb": 14.906183242797852,
+          "exact_flat_target_recall_at_10": 0.027677496991576414,
+          "direction": "image_to_text"
+        },
+        {
+          "index": "ivf_flat",
+          "target_retrieval": {
+            "recall_at_1": 0.006016847172081829,
+            "recall_at_5": 0.01684717208182912,
+            "recall_at_10": 0.027677496991576414,
+            "mrr_at_10": 0.010780184516646609,
+            "ndcg_at_10": 0.014673023015013439,
+            "queries": 831
+          },
+          "ann_recall_at_10_vs_flat": 0.8577617328519856,
+          "mean_query_latency_ms": 0.010415242601602946,
+          "build_seconds": 0.015037417178973556,
+          "index_size_mb": 13.372477531433105,
+          "exact_flat_target_recall_at_10": 0.027677496991576414,
+          "direction": "image_to_text"
+        },
+        {
+          "index": "ivf_pq",
+          "target_retrieval": {
+            "recall_at_1": 0.006016847172081829,
+            "recall_at_5": 0.00842358604091456,
+            "recall_at_10": 0.01444043321299639,
+            "mrr_at_10": 0.0077383340018719075,
+            "ndcg_at_10": 0.009255770823074112,
+            "queries": 831
+          },
+          "ann_recall_at_10_vs_flat": 0.1233453670276775,
+          "mean_query_latency_ms": 0.005342107642751308,
+          "build_seconds": 0.06666079210117459,
+          "index_size_mb": 0.4144706726074219,
+          "exact_flat_target_recall_at_10": 0.027677496991576414,
+          "nprobe_sweep": [
+            {
+              "nprobe": 1,
+              "clusters_searched": 1,
+              "total_clusters": 82,
+              "target_retrieval": {
+                "recall_at_1": 0.0036101083032490976,
+                "recall_at_5": 0.0036101083032490976,
+                "recall_at_10": 0.006016847172081829,
+                "mrr_at_10": 0.003894237197486295,
+                "ndcg_at_10": 0.004351979389229495,
+                "queries": 831
+              },
+              "ann_recall_at_10_vs_flat": 0.08628158844765342,
+              "mean_query_latency_ms": 0.0033405836936081933
+            },
+            {
+              "nprobe": 4,
+              "clusters_searched": 4,
+              "total_clusters": 82,
+              "target_retrieval": {
+                "recall_at_1": 0.006016847172081829,
+                "recall_at_5": 0.009626955475330927,
+                "recall_at_10": 0.01444043321299639,
+                "mrr_at_10": 0.007855328252440166,
+                "ndcg_at_10": 0.009362755482625397,
+                "queries": 831
+              },
+              "ann_recall_at_10_vs_flat": 0.11829121540312877,
+              "mean_query_latency_ms": 0.003723425467898699
+            },
+            {
+              "nprobe": 8,
+              "clusters_searched": 8,
+              "total_clusters": 82,
+              "target_retrieval": {
+                "recall_at_1": 0.006016847172081829,
+                "recall_at_5": 0.00842358604091456,
+                "recall_at_10": 0.013237063778580024,
+                "mrr_at_10": 0.007604626286936756,
+                "ndcg_at_10": 0.008893520527449586,
+                "queries": 831
+              },
+              "ann_recall_at_10_vs_flat": 0.1235860409145608,
+              "mean_query_latency_ms": 0.004058674361139858
+            },
+            {
+              "nprobe": 16,
+              "clusters_searched": 16,
+              "total_clusters": 82,
+              "target_retrieval": {
+                "recall_at_1": 0.006016847172081829,
+                "recall_at_5": 0.00842358604091456,
+                "recall_at_10": 0.01444043321299639,
+                "mrr_at_10": 0.0077383340018719075,
+                "ndcg_at_10": 0.009255770823074112,
+                "queries": 831
+              },
+              "ann_recall_at_10_vs_flat": 0.1233453670276775,
+              "mean_query_latency_ms": 0.005409195649333379
+            },
+            {
+              "nprobe": 82,
+              "clusters_searched": 82,
+              "total_clusters": 82,
+              "target_retrieval": {
+                "recall_at_1": 0.006016847172081829,
+                "recall_at_5": 0.00842358604091456,
+                "recall_at_10": 0.01444043321299639,
+                "mrr_at_10": 0.0077383340018719075,
+                "ndcg_at_10": 0.009255770823074112,
+                "queries": 831
+              },
+              "ann_recall_at_10_vs_flat": 0.1229843561973526,
+              "mean_query_latency_ms": 0.019511552393059867
+            }
+          ],
+          "direction": "image_to_text"
+        }
+      ],
+      "text_to_image": [
+        {
+          "index": "flat",
+          "target_retrieval": {
+            "recall_at_1": 0.0012033694344163659,
+            "recall_at_5": 0.006016847172081829,
+            "recall_at_10": 0.015643802647412757,
+            "mrr_at_10": 0.003800164269478349,
+            "ndcg_at_10": 0.006446355885866001,
+            "queries": 831
+          },
+          "ann_recall_at_10_vs_flat": 1.0,
+          "mean_query_latency_ms": 0.006258764632593137,
+          "build_seconds": 0.0010739159770309925,
+          "index_size_mb": 13.160199165344238,
+          "exact_flat_target_recall_at_10": 0.015643802647412757,
+          "direction": "text_to_image"
+        },
+        {
+          "index": "hnsw",
+          "target_retrieval": {
+            "recall_at_1": 0.0012033694344163659,
+            "recall_at_5": 0.006016847172081829,
+            "recall_at_10": 0.015643802647412757,
+            "mrr_at_10": 0.003918591102706626,
+            "ndcg_at_10": 0.006566025799776334,
+            "queries": 831
+          },
+          "ann_recall_at_10_vs_flat": 0.8873646209386282,
+          "mean_query_latency_ms": 0.008217659448279084,
+          "build_seconds": 0.10799441603012383,
+          "index_size_mb": 14.906183242797852,
+          "exact_flat_target_recall_at_10": 0.015643802647412757,
+          "direction": "text_to_image"
+        },
+        {
+          "index": "ivf_flat",
+          "target_retrieval": {
+            "recall_at_1": 0.0012033694344163659,
+            "recall_at_5": 0.006016847172081829,
+            "recall_at_10": 0.013237063778580024,
+            "mrr_at_10": 0.003494546635340859,
+            "ndcg_at_10": 0.005682982445436021,
+            "queries": 831
+          },
+          "ann_recall_at_10_vs_flat": 0.904332129963899,
+          "mean_query_latency_ms": 0.009896440003358644,
+          "build_seconds": 0.015711375046521425,
+          "index_size_mb": 13.372477531433105,
+          "exact_flat_target_recall_at_10": 0.015643802647412757,
+          "direction": "text_to_image"
+        },
+        {
+          "index": "ivf_pq",
+          "target_retrieval": {
+            "recall_at_1": 0.0,
+            "recall_at_5": 0.006016847172081829,
+            "recall_at_10": 0.010830324909747292,
+            "mrr_at_10": 0.002929631539739843,
+            "ndcg_at_10": 0.004766022982826026,
+            "queries": 831
+          },
+          "ann_recall_at_10_vs_flat": 0.18014440433212994,
+          "mean_query_latency_ms": 0.0053049540920485656,
+          "build_seconds": 0.061012583086267114,
+          "index_size_mb": 0.4144706726074219,
+          "exact_flat_target_recall_at_10": 0.015643802647412757,
+          "nprobe_sweep": [
+            {
+              "nprobe": 1,
+              "clusters_searched": 1,
+              "total_clusters": 82,
+              "target_retrieval": {
+                "recall_at_1": 0.0,
+                "recall_at_5": 0.0012033694344163659,
+                "recall_at_10": 0.0048134777376654635,
+                "mrr_at_10": 0.0008652799266517676,
+                "ndcg_at_10": 0.001751782783374915,
+                "queries": 831
+              },
+              "ann_recall_at_10_vs_flat": 0.12671480144404335,
+              "mean_query_latency_ms": 0.0034718814044832178
+            },
+            {
+              "nprobe": 4,
+              "clusters_searched": 4,
+              "total_clusters": 82,
+              "target_retrieval": {
+                "recall_at_1": 0.0,
+                "recall_at_5": 0.0036101083032490976,
+                "recall_at_10": 0.009626955475330927,
+                "mrr_at_10": 0.002207609879090023,
+                "ndcg_at_10": 0.003889106334825893,
+                "queries": 831
+              },
+              "ann_recall_at_10_vs_flat": 0.17376654632972324,
+              "mean_query_latency_ms": 0.003600260579037322
+            },
+            {
+              "nprobe": 8,
+              "clusters_searched": 8,
+              "total_clusters": 82,
+              "target_retrieval": {
+                "recall_at_1": 0.0,
+                "recall_at_5": 0.006016847172081829,
+                "recall_at_10": 0.010830324909747292,
+                "mrr_at_10": 0.002929631539739843,
+                "ndcg_at_10": 0.004766022982826026,
+                "queries": 831
+              },
+              "ann_recall_at_10_vs_flat": 0.1793020457280385,
+              "mean_query_latency_ms": 0.004098064711073102
+            },
+            {
+              "nprobe": 16,
+              "clusters_searched": 16,
+              "total_clusters": 82,
+              "target_retrieval": {
+                "recall_at_1": 0.0,
+                "recall_at_5": 0.006016847172081829,
+                "recall_at_10": 0.010830324909747292,
+                "mrr_at_10": 0.002929631539739843,
+                "ndcg_at_10": 0.004766022982826026,
+                "queries": 831
+              },
+              "ann_recall_at_10_vs_flat": 0.18014440433212994,
+              "mean_query_latency_ms": 0.0051482447235879775
+            },
+            {
+              "nprobe": 82,
+              "clusters_searched": 82,
+              "total_clusters": 82,
+              "target_retrieval": {
+                "recall_at_1": 0.0,
+                "recall_at_5": 0.006016847172081829,
+                "recall_at_10": 0.010830324909747292,
+                "mrr_at_10": 0.002929631539739843,
+                "ndcg_at_10": 0.004766022982826026,
+                "queries": 831
+              },
+              "ann_recall_at_10_vs_flat": 0.18038507821901326,
+              "mean_query_latency_ms": 0.019984366596372694
+            }
+          ],
+          "direction": "text_to_image"
+        }
+      ]
+    }
+  ]
+}

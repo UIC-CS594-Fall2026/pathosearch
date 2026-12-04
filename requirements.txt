@@ -1,0 +1,15 @@
+numpy>=1.26,<3
+pandas>=2.2
+pillow>=10
+pydantic>=2.7
+fastapi>=0.115
+uvicorn>=0.30
+python-multipart>=0.0.9
+streamlit>=1.37
+requests>=2.32
+transformers>=4.44,<5
+torch>=2.3
+faiss-cpu>=1.8
+langgraph>=0.2
+scikit-learn>=1.5
+pytest>=8

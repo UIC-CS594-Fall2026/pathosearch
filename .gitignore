@@ -1,0 +1,24 @@
+.venv/
+__pycache__/
+.pytest_cache/
+.DS_Store
+.env
+
+# datasets and anything derived from them (licenses restrict redistribution)
+data/*
+!data/manifest.example.csv
+!data/README.md
+
+# built indexes, embeddings and adapter weights: rebuild with the scripts
+artifacts/*.npy
+artifacts/*.faiss
+artifacts/*.npz
+artifacts/metadata.json
+artifacts_v2/*.npy
+artifacts_v2/*.faiss
+artifacts_v2/metadata.json
+artifacts_v2/*.csv
+artifacts/semantic_review_*.csv
+
+# local backups
+_backup_ui/

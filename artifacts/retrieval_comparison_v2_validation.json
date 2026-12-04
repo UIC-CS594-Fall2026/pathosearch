@@ -1,0 +1,137 @@
+{
+  "split": "validation",
+  "model": "vinid/plip",
+  "training_gallery": 5907,
+  "evaluation_queries": 831,
+  "weighting": {
+    "yes_no": 0.25,
+    "other_answers": 1.0
+  },
+  "representations": [
+    {
+      "representation": "combined_qa",
+      "image_to_text": {
+        "recall_at_1": 0.0048134777376654635,
+        "recall_at_5": 0.021660649819494584,
+        "recall_at_10": 0.03489771359807461,
+        "mrr": 0.01177869463068019,
+        "ndcg_at_10": 0.017163119710058516,
+        "queries": 831,
+        "direction": "image_to_text",
+        "top_10_latency_ms": 0.0063426087685512144,
+        "exhaustive_ranking_ms_per_query": 0.0891518254039269
+      },
+      "text_to_image": {
+        "recall_at_1": 0.0036101083032490976,
+        "recall_at_5": 0.013237063778580024,
+        "recall_at_10": 0.024067388688327317,
+        "mrr": 0.008372968120260537,
+        "ndcg_at_10": 0.011978920932031309,
+        "queries": 831,
+        "direction": "text_to_image",
+        "top_10_latency_ms": 0.00612835862665974,
+        "exhaustive_ranking_ms_per_query": 0.07453605041768577
+      }
+    },
+    {
+      "representation": "question_only",
+      "image_to_text": {
+        "recall_at_1": 0.0036101083032490976,
+        "recall_at_5": 0.02045728038507822,
+        "recall_at_10": 0.04091456077015644,
+        "mrr": 0.011844593433041084,
+        "ndcg_at_10": 0.018508089779023608,
+        "queries": 831,
+        "direction": "image_to_text",
+        "top_10_latency_ms": 0.007809365894443722,
+        "exhaustive_ranking_ms_per_query": 0.2885494887196738
+      },
+      "text_to_image": {
+        "recall_at_1": 0.0048134777376654635,
+        "recall_at_5": 0.018050541516245487,
+        "recall_at_10": 0.027677496991576414,
+        "mrr": 0.010241533436479286,
+        "ndcg_at_10": 0.014269915104959377,
+        "queries": 831,
+        "direction": "text_to_image",
+        "top_10_latency_ms": 0.0068625148327485464,
+        "exhaustive_ranking_ms_per_query": 0.1168238062402581
+      }
+    },
+    {
+      "representation": "answer_only",
+      "image_to_text": {
+        "recall_at_1": 0.009626955475330927,
+        "recall_at_5": 0.018050541516245487,
+        "recall_at_10": 0.0421179302045728,
+        "mrr": 0.015639027371879357,
+        "ndcg_at_10": 0.021574692592209784,
+        "queries": 831,
+        "direction": "image_to_text",
+        "top_10_latency_ms": 0.00735183518769939,
+        "exhaustive_ranking_ms_per_query": 0.07680034159573981
+      },
+      "text_to_image": {
+        "recall_at_1": 0.0048134777376654635,
+        "recall_at_5": 0.019253910950661854,
+        "recall_at_10": 0.02888086642599278,
+        "mrr": 0.011272515424139972,
+        "ndcg_at_10": 0.015381805750548814,
+        "queries": 831,
+        "direction": "text_to_image",
+        "top_10_latency_ms": 0.006169223906886994,
+        "exhaustive_ranking_ms_per_query": 0.07973570980705437
+      }
+    },
+    {
+      "representation": "individual_qa_mean",
+      "image_to_text": {
+        "recall_at_1": 0.007220216606498195,
+        "recall_at_5": 0.019253910950661854,
+        "recall_at_10": 0.027677496991576414,
+        "mrr": 0.012536530857830496,
+        "ndcg_at_10": 0.016044066601067785,
+        "queries": 831,
+        "direction": "image_to_text",
+        "top_10_latency_ms": 0.006048585972989653,
+        "exhaustive_ranking_ms_per_query": 0.06719675082063345
+      },
+      "text_to_image": {
+        "recall_at_1": 0.0012033694344163659,
+        "recall_at_5": 0.006016847172081829,
+        "recall_at_10": 0.010830324909747292,
+        "mrr": 0.0037820182224514356,
+        "ndcg_at_10": 0.005430813885955621,
+        "queries": 831,
+        "direction": "text_to_image",
+        "top_10_latency_ms": 0.005740473141039752,
+        "exhaustive_ranking_ms_per_query": 0.06621966427629175
+      }
+    },
+    {
+      "representation": "individual_qa_weighted",
+      "image_to_text": {
+        "recall_at_1": 0.007220216606498195,
+        "recall_at_5": 0.019253910950661854,
+        "recall_at_10": 0.027677496991576414,
+        "mrr": 0.011986896643936354,
+        "ndcg_at_10": 0.015631469891804643,
+        "queries": 831,
+        "direction": "image_to_text",
+        "top_10_latency_ms": 0.006769203539449099,
+        "exhaustive_ranking_ms_per_query": 0.08483483735135747
+      },
+      "text_to_image": {
+        "recall_at_1": 0.0012033694344163659,
+        "recall_at_5": 0.006016847172081829,
+        "recall_at_10": 0.015643802647412757,
+        "mrr": 0.003800164269478349,
+        "ndcg_at_10": 0.006446355885866001,
+        "queries": 831,
+        "direction": "text_to_image",
+        "top_10_latency_ms": 0.006858554750537471,
+        "exhaustive_ranking_ms_per_query": 0.09550877497111201
+      }
+    }
+  ]
+}

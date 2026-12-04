@@ -1,0 +1,28 @@
+{
+  "split": "validation",
+  "model": "vinid/plip",
+  "training_gallery": 5907,
+  "evaluation_queries": 831,
+  "results": [
+    {
+      "recall_at_1": 0.0048134777376654635,
+      "recall_at_5": 0.021660649819494584,
+      "recall_at_10": 0.03489771359807461,
+      "mrr": 0.016365112069292895,
+      "ndcg_at_10": 0.017005562846554956,
+      "queries": 831,
+      "direction": "image_to_text",
+      "mean_latency_ms": 0.09905680858280183
+    },
+    {
+      "recall_at_1": 0.0036101083032490976,
+      "recall_at_5": 0.013237063778580024,
+      "recall_at_10": 0.024067388688327317,
+      "mrr": 0.011598770784571732,
+      "ndcg_at_10": 0.011978920932031309,
+      "queries": 831,
+      "direction": "text_to_image",
+      "mean_latency_ms": 0.06576679802749633
+    }
+  ]
+}

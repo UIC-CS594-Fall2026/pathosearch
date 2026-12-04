@@ -1,0 +1,3 @@
+id,image_path,caption,organ,source,split
+sample001,images/sample001.jpg,Histopathology showing epithelial tissue,stomach,PathVQA,train
+sample002,images/sample002.jpg,Microscopic examination of glandular tissue,colon,ARCH,train

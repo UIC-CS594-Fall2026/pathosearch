@@ -1,0 +1,11 @@
+{
+  "query_dataset": "ARCH",
+  "gallery_dataset": "PathVQA train",
+  "query_count": 100,
+  "gallery_count": 2598,
+  "top_k_per_modality": 10,
+  "candidate_pairs": 1980,
+  "retrieval_model": "vinid/plip",
+  "gallery_representation": "answer_only",
+  "random_seed": 42
+}
