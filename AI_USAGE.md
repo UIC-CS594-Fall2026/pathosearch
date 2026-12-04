@@ -22,7 +22,7 @@ Note: PLIP (vinid/plip) and FAISS are components of the system, not tools used t
 
 ## Code written by me
 
-- (Fill in: any code you wrote or changed yourself, e.g. earlier scripts, dataset setup.)
+- Earlier parts of the project (before the AI sessions described above) were written before this record was kept, and the AI involvement in them is not fully recorded. These include `pathosearch/api.py`, `data.py`, `encoder.py`, `generation.py`, `index.py`, `retrieval.py`, the dataset and index scripts in `scripts/` (`download_datasets.py`, `extract_pathvqa.py`, `prepare_arch.py`, `prepare_pathmmu.py`, `build_manifest.py`, `build_index.py`, `evaluate_retrieval.py`, `benchmark.py`, `describe.py`, and the analysis scripts), `review_app.py`, and `tests/`.
 - I set up the environment, downloaded the datasets (ARCH manually), ran all scripts, tested the app, and decided what to keep.
 
 Most of the code in this repository was written by AI (Claude) and then run, tested and reviewed by me. Course policy on AI use: to be confirmed with the instructor.
