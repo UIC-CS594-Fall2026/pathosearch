@@ -7,6 +7,8 @@ Built for CS 594 (Vector Databases) with PLIP embeddings, FAISS indexes (Flat, H
 a LangGraph retrieval flow with a confidence check, a FastAPI backend, and a Streamlit app.
 Data: ARCH and PathVQA (5,907 image-caption records).
 
+**Demo video:** [PathoSearch: Finding Similar Pathology Cases](https://share.vidyard.com/watch/yAtQm4hm5hueX7UoffwpZZ)
+
 ## Key findings
 
 - **HNSW and IVF-Flat match exact search** for same-modality queries (recall@10 above 98.9%). Product-quantized
