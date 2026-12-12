@@ -17,16 +17,49 @@ Data: ARCH and PathVQA (5,907 image-caption records).
 - **Absolute quality is modest and there is no expert ground truth.** Image search finds the same organ
   36% to 46% of the time (chance 7.6%). See Limitations.
 
-## How it works
+## Architecture
 
 ```
-query (image / text / both)
-   -> encode with PLIP (512-d, normalized)
-   -> retrieve from FAISS (image index and/or text index)
-   -> rank (embedding similarity + exact-word score + adapter signal for text)
-   -> confidence check: match / weak match / no close match
-   -> show reference cases (or abstain if nothing is close)
+ Streamlit app (app.py)                       FastAPI backend (pathosearch/api.py)
+ ┌──────────────────────┐   HTTP: POST /search     ┌───────────────────────────────────────────┐
+ │ upload image / type  │ ───────────────────────> │ LangGraph search flow (graph.py)          │
+ │ text / hybrid weight │   GET /facets, /image,   │                                           │
+ │ organ + source filter│       /health            │ encode ─> retrieve ─> rank ─> evaluate    │
+ │ results + confidence │ <─────────────────────── │              ^                    │       │
+ └──────────────────────┘     JSON results         │              └──── relax <────────┤       │
+                                                   │                  (no good result) │       │
+                                                   │                                   v       │
+                                                   │                       generate_description│
+                                                   └───────┬───────────────────────────┬───────┘
+                                                           │                           │
+                                     ┌─────────────────────v──────┐      ┌─────────────v────────────┐
+                                     │ PLIP encoder (512-d,       │      │ Store (store.py)         │
+                                     │ L2-normalized)             │      │ FAISS image + text index │
+                                     │ images and text            │      │ metadata, BM25 scores,   │
+                                     └────────────────────────────┘      │ adapter weights          │
+                                                                         └──────────────────────────┘
 ```
+
+**The search flow** (each box is a LangGraph node in `pathosearch/graph.py`):
+
+1. **encode:** the query image and/or text goes through PLIP and becomes a normalized 512-d vector.
+2. **retrieve:** FAISS returns candidates. Image queries search the image index (image to image). Text queries search both the text index and the image index, and add exact-word (BM25-style) candidates. Hybrid mixes image-to-image and text-to-caption evidence.
+3. **rank:** text results are scored by embedding similarity, the exact-word score, and a small adapter signal; duplicate captions are dropped.
+4. **evaluate:** a confidence check labels the result match, weak match, or no close match, using similarity cutoffs.
+5. **relax:** if organ/source filters left nothing good, the filters are loosened and retrieval runs again.
+6. **generate_description:** builds the extractive summary from the matching captions, or abstains when nothing is close.
+
+**Main design choices**
+
+| Choice | Why |
+|---|---|
+| Image queries search image to image, not image to text | Same-modality matching was far more reliable than PLIP cross-modal matching (the modality gap). |
+| Exact-word score added to text search | Embeddings alone ranked loosely related captions above ones containing the query word. |
+| Confidence check that can abstain | Raw similarity separates good from bad matches only weakly, so the app says "no close match" instead of showing misleading results. |
+| Four FAISS index types, built for both modalities | To benchmark recall and latency against exact search (see Results). |
+| Small learned adapter on frozen PLIP vectors | Cheap way to improve text-to-image retrieval without fine-tuning PLIP. |
+| FastAPI backend, Streamlit front end | The search logic is separate from the UI, so it can be tested and reused. |
+| Extractive summary instead of a generated diagnosis | The tool retrieves reference cases only and makes no claim about the query image. |
 
 ## What it does
 
